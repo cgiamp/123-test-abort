@@ -5,7 +5,7 @@
 "donottouchtheconfig","Fast|Running|Stable|Valid","cl","191.115.235.89","56010",true,"NULL"
 "SENDNOOSEplz","Exit|Fast|Guard|HSDir|Running|Stable|V2Dir|Valid","us","204.137.14.106","443",true,"NULL"
 "titamon3","Exit|Fast|Guard|HSDir|Running|Stable|V2Dir|Valid","it","178.218.144.18","443",true,"NULL"
-"TriplebitExitMO26C","Exit|Fast|HSDir|Running|Stable|V2Dir|Valid","us","103.17.154.219","993",true,"exit-mo26.tor-relay.triplebit.net"
+"TriplebitExitMO26C","Exit|Fast|Guard|HSDir|Running|Stable|V2Dir|Valid","us","103.17.154.219","993",true,"exit-mo26.tor-relay.triplebit.net"
 "Hooyah2","Fast|Running|V2Dir|Valid","us","45.74.50.182","9001",false,"NULL"
 "9g4net3","Fast|Guard|HSDir|Running|Stable|V2Dir|Valid","gb","185.184.70.225","443",true,"NULL"
 "masterp","Fast|Guard|HSDir|Running|Stable|V2Dir|Valid","us","96.9.98.148","443",true,"NULL"
