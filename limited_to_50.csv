@@ -1,5 +1,5 @@
 "nickname","flags","country_code","ip","port","is_running","verified_hostname"
-"BaumiMiddleRelays","Fast|Running|V2Dir|Valid","de","91.66.247.27","9006",true,"ip-091-066-247-027.vkd75.pools.vodafone-ip.de"
+"BaumiMiddleRelays","Fast|Running|V2Dir|Valid","de","91.66.247.27","9006",false,"ip-091-066-247-027.vkd75.pools.vodafone-ip.de"
 "Quintex152","Exit|Fast|Guard|HSDir|Running|Stable|V2Dir|Valid","us","204.8.96.141","444",true,"tor52.quintex.com"
 "seele","Fast|HSDir|Running|Stable|V2Dir|Valid","us","104.53.221.159","9001",true,"104-53-221-159.lightspeed.sntcca.sbcglobal.net"
 "donottouchtheconfig","Running|Stable|Valid","cl","191.115.235.89","56010",true,"NULL"
